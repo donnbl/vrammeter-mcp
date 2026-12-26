@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vrammeter-mcp"
+version = "1.0.0"
+description = "Zero-dependency MCP server for exact LLM GPU VRAM, GQA KV-cache, and tokens/sec sizing powered by VRAMMeter.com"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+urls = {Homepage = "https://vrammeter.com", Repository = "https://github.com/donnbl/vrammeter-mcp"}
+
+[project.scripts]
+vrammeter-mcp = "vrammeter_mcp:main"
